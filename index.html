@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact List</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-area">
+        <form id="postDataBtn" action="">
+          <input required type="text" id="name" placeholder="Name" />
+          <input required type="text" id="number" placeholder="Number" />
+          <button type="submit">Add Contact</button>
+        </form>
+      </div>
+
+      <div id="contactList" class="contact-list"></div>
+    </div>
+
+    <div id="editModal" class="modal">
+      <form id="editData" action="">
+        <input required type="text" id="editName" placeholder="Name" />
+        <input required type="text" id="editNumber" placeholder="Number" />
+        <button type="submit">Edit Data</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
